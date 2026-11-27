@@ -95,6 +95,7 @@ class Application(Adw.Application):
         self.last_seconds = None
         self.hold()
         self.window = CountdownWindow(self, action)
+        self.window.connect("notify::visible", self._on_visible)
         if self.main_window:
             main, self.main_window = self.main_window, None
             main.destroy()
@@ -104,7 +105,7 @@ class Application(Adw.Application):
             self.inhibit_cookie = self.inhibit(self.window, Gtk.ApplicationInhibitFlags.SUSPEND,
                                                _("A shutdown timer is running"))
         self.tray = None if self.selftest else Tray(self.on_tray_command, {
-            "title": _("Shutdown Timer"), "show": _("Show countdown"), "pause": _("Pause"),
+            "title": _("Shutdown Timer"), "show": _("Show countdown"), "hide": _("Hide countdown"), "pause": _("Pause"),
             "resume": _("Resume"), "add15": _("+15 minutes"), "add30": _("+30 minutes"), "add60": _("+1 hour"),
             "stop": _("Stop and exit"),
         }, "system-shutdown-symbolic")
@@ -226,6 +227,11 @@ class Application(Adw.Application):
             self.window.minimize()
             self.notify(_("Still counting"), _("The countdown was minimized. Click its icon in the dock to see it."))
 
+    def _on_visible(self, window, _param):
+        """Tells the icon near the clock whether its menu should offer "Show" or "Hide"."""
+        if self.tray:
+            self.tray.send({"visible": window.get_visible()})
+
     def show_countdown(self):
         if self.window:
             self.window.present()
@@ -234,6 +240,8 @@ class Application(Adw.Application):
         name = command.get("cmd")
         if name == "show":
             self.show_countdown()
+        elif name == "hide":
+            self.hide_countdown()
         elif name == "pause":
             self.guarded(self.toggle_pause)
         elif name == "add":

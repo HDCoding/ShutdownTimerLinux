@@ -2,6 +2,6 @@
 
 APP_ID = "io.github.hdcoding.ShutdownTimerLinux"
 APP_NAME = "Shutdown Timer"
-VERSION = "1.0.2"
+VERSION = "1.0.3"
 GETTEXT_DOMAIN = "shutdown-timer-linux"
 WEBSITE = "https://github.com/HDCoding/ShutdownTimerLinux"

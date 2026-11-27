@@ -1,8 +1,9 @@
 #!/usr/bin/python3
 """Icon near the clock for Shutdown Timer Linux (separate process: GTK 3 + AyatanaAppIndicator).
 
-Reads JSON lines on stdin: {"labels": {...}, "icon": "..."} once, then {"time": "01:02:03", "paused": false}.
-Writes JSON lines on stdout when a menu item is clicked: {"cmd": "show" | "pause" | "stop"} or
+Reads JSON lines on stdin: {"labels": {...}, "icon": "..."} once, then {"time": "01:02:03", "paused": false,
+"visible": true} (any of these keys).
+Writes JSON lines on stdout when a menu item is clicked: {"cmd": "show" | "hide" | "pause" | "stop"} or
 {"cmd": "add", "seconds": 900}. Exits when stdin closes (the app ended).
 """
 
@@ -38,7 +39,10 @@ class Indicator:
         self.time_item = Gtk.MenuItem(label="--:--:--", sensitive=False)
         menu.append(self.time_item)
         menu.append(Gtk.SeparatorMenuItem())
-        self._item(menu, labels["show"], {"cmd": "show"})
+        self.visible = True
+        self.window_item = Gtk.MenuItem(label=labels["hide"])
+        self.window_item.connect("activate", lambda *_: send({"cmd": "hide" if self.visible else "show"}))
+        menu.append(self.window_item)
         self.pause_item = self._item(menu, labels["pause"], {"cmd": "pause"})
         for key, seconds in (("add15", 900), ("add30", 1800), ("add60", 3600)):
             self._item(menu, labels[key], {"cmd": "add", "seconds": seconds})
@@ -57,6 +61,9 @@ class Indicator:
         if "time" in data:
             self.time_item.set_label(data["time"])
             self.indicator.set_label(data["time"], "00:00:00")
+        if "visible" in data:
+            self.visible = bool(data["visible"])
+            self.window_item.set_label(self.labels["hide" if self.visible else "show"])
         if "paused" in data:
             self.pause_item.set_label(self.labels["resume" if data["paused"] else "pause"])
         return False

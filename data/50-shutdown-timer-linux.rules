@@ -1,0 +1,10 @@
+// Shutdown Timer Linux: lets the person sitting at the computer (local, active session) shut down or restart even
+// while the desktop session holds a "block" inhibitor. Without it, newer systemd asks for the administrator
+// password when the timer reaches zero, and nobody is there to type it.
+polkit.addRule(function (action, subject) {
+    if ((action.id == "org.freedesktop.login1.power-off-ignore-inhibit" ||
+         action.id == "org.freedesktop.login1.reboot-ignore-inhibit") &&
+        subject.local && subject.active) {
+        return polkit.Result.YES;
+    }
+});

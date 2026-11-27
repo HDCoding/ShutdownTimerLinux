@@ -1,0 +1,4 @@
+#!/bin/sh
+# Starts Shutdown Timer Linux (installed in /usr/share/shutdown-timer-linux).
+export PYTHONPATH="/usr/share/shutdown-timer-linux${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m shutdown_timer "$@"

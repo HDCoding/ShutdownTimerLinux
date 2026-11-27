@@ -1,0 +1,335 @@
+# Spanish translations for Shutdown Timer Linux package.
+# Copyright (C) 2026 THE Shutdown Timer Linux'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Shutdown Timer Linux package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Shutdown Timer Linux 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/HDCoding/ShutdownTimerLinux/issues\n"
+"POT-Creation-Date: 2026-11-27 11:19-0300\n"
+"PO-Revision-Date: 2026-11-27 11:19-0300\n"
+"Last-Translator: HDCoding\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/shutdown_timer/app.py:49 src/shutdown_timer/app.py:104
+#: src/shutdown_timer/app.py:258 src/shutdown_timer/countdown_window.py:35
+#: src/shutdown_timer/main_window.py:15
+msgid "Shutdown Timer"
+msgstr "Shutdown Timer"
+
+#: src/shutdown_timer/app.py:102
+msgid "A shutdown timer is running"
+msgstr "Hay un temporizador de apagado en marcha"
+
+#: src/shutdown_timer/app.py:104
+msgid "Show countdown"
+msgstr "Mostrar cuenta atrás"
+
+#: src/shutdown_timer/app.py:104 src/shutdown_timer/countdown_window.py:16
+msgid "Pause"
+msgstr "Pausar"
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:16
+msgid "Resume"
+msgstr "Continuar"
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:250
+#: src/shutdown_timer/countdown_window.py:21
+msgid "+15 minutes"
+msgstr "+15 minutos"
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:21
+msgid "+30 minutes"
+msgstr "+30 minutos"
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:21
+msgid "+1 hour"
+msgstr "+1 hora"
+
+#: src/shutdown_timer/app.py:106 src/shutdown_timer/countdown_window.py:28
+msgid "Stop and exit"
+msgstr "Detener y salir"
+
+#: src/shutdown_timer/app.py:114
+#, python-format
+msgid "at %s"
+msgstr "a las %s"
+
+#: src/shutdown_timer/app.py:115
+#, python-format
+msgid "on %(date)s at %(time)s"
+msgstr "el %(date)s a las %(time)s"
+
+#: src/shutdown_timer/app.py:168
+#, python-format
+msgid "It did not work: %s"
+msgstr "No funcionó: %s"
+
+#: src/shutdown_timer/app.py:168
+msgid "unknown error"
+msgstr "error desconocido"
+
+#: src/shutdown_timer/app.py:204
+msgid "Stop the timer?"
+msgstr "¿Detener el temporizador?"
+
+#: src/shutdown_timer/app.py:205
+msgid "The computer will not be turned off."
+msgstr "El ordenador no se apagará."
+
+#: src/shutdown_timer/app.py:205
+msgid "Stop"
+msgstr "Detener"
+
+#: src/shutdown_timer/app.py:210
+msgid "Timer stopped"
+msgstr "Temporizador detenido"
+
+#: src/shutdown_timer/app.py:210
+msgid "Nothing will happen to the computer."
+msgstr "No le pasará nada al ordenador."
+
+#: src/shutdown_timer/app.py:217
+msgid "Still counting"
+msgstr "Sigue contando"
+
+#: src/shutdown_timer/app.py:217
+msgid "Open Shutdown Timer again or use the icon near the clock to see it."
+msgstr "Abre de nuevo el Shutdown Timer o usa el icono junto al reloj para verlo."
+
+#: src/shutdown_timer/app.py:243
+#, python-format
+msgid "%d hour left"
+msgid_plural "%d hours left"
+msgstr[0] "Queda %d hora"
+msgstr[1] "Quedan %d horas"
+
+#: src/shutdown_timer/app.py:245
+#, python-format
+msgid "%d minute left"
+msgid_plural "%d minutes left"
+msgstr[0] "Queda %d minuto"
+msgstr[1] "Quedan %d minutos"
+
+#: src/shutdown_timer/app.py:247
+#, python-format
+msgid "%d second left"
+msgid_plural "%d seconds left"
+msgstr[0] "Queda %d segundo"
+msgstr[1] "Quedan %d segundos"
+
+#: src/shutdown_timer/app.py:251
+msgid "Show"
+msgstr "Mostrar"
+
+#: src/shutdown_timer/app.py:261
+msgid "Pick a time and let the computer shut down, restart, suspend or lock by itself."
+msgstr "Elige un tiempo y deja que el ordenador se apague, reinicie, suspenda o bloquee solo."
+
+#: src/shutdown_timer/app.py:262
+msgid "translator-credits"
+msgstr "HDCoding"
+
+#: src/shutdown_timer/countdown_window.py:17
+msgid "Reset timer"
+msgstr "Reiniciar el tiempo"
+
+#: src/shutdown_timer/countdown_window.py:18
+msgid "Set a new time…"
+msgstr "Establecer un nuevo tiempo…"
+
+#: src/shutdown_timer/countdown_window.py:27
+msgid "Hide (keeps running)"
+msgstr "Ocultar (sigue contando)"
+
+#: src/shutdown_timer/countdown_window.py:40
+msgid "Options"
+msgstr "Opciones"
+
+#: src/shutdown_timer/countdown_window.py:45
+msgid "Right-click for options"
+msgstr "Haz clic derecho para ver las opciones"
+
+#: src/shutdown_timer/countdown_window.py:81
+msgid "Paused"
+msgstr "En pausa"
+
+#: src/shutdown_timer/dialogs.py:29
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/shutdown_timer/dialogs.py:41 src/shutdown_timer/dialogs.py:63
+#: src/shutdown_timer/dialogs.py:64
+msgid "Password"
+msgstr "Contraseña"
+
+#: src/shutdown_timer/dialogs.py:42
+msgid "Repeat the password"
+msgstr "Repite la contraseña"
+
+#: src/shutdown_timer/dialogs.py:43 src/shutdown_timer/main_window.py:51
+msgid "Protect with a password"
+msgstr "Proteger con contraseña"
+
+#: src/shutdown_timer/dialogs.py:44
+msgid "Stopping, pausing or changing the timer will ask for this password."
+msgstr "Para detener, pausar o cambiar el temporizador se pedirá esta contraseña."
+
+#: src/shutdown_timer/dialogs.py:45 src/shutdown_timer/main_window.py:59
+msgid "Start"
+msgstr "Iniciar"
+
+#: src/shutdown_timer/dialogs.py:51
+msgid "The password is empty."
+msgstr "La contraseña está vacía."
+
+#: src/shutdown_timer/dialogs.py:53
+msgid "The passwords are different."
+msgstr "Las contraseñas no coinciden."
+
+#: src/shutdown_timer/dialogs.py:64
+msgid "This timer is protected. Type the password to continue."
+msgstr "Este temporizador está protegido. Escribe la contraseña para continuar."
+
+#: src/shutdown_timer/dialogs.py:65
+msgid "Unlock"
+msgstr "Desbloquear"
+
+#: src/shutdown_timer/dialogs.py:73
+msgid "Wrong password. The timer was not changed."
+msgstr "Contraseña incorrecta. El temporizador no se cambió."
+
+#: src/shutdown_timer/dialogs.py:81
+msgid "e.g. 1:30 or 90"
+msgstr "p. ej. 1:30 o 90"
+
+#: src/shutdown_timer/dialogs.py:82
+msgid "New time"
+msgstr "Nuevo tiempo"
+
+#: src/shutdown_timer/dialogs.py:83
+msgid "Hours and minutes (1:30) or only minutes (90). It replaces the current time."
+msgstr "Horas y minutos (1:30) o solo minutos (90). Reemplaza el tiempo actual."
+
+#: src/shutdown_timer/dialogs.py:84
+msgid "Change"
+msgstr "Cambiar"
+
+#: src/shutdown_timer/dialogs.py:91
+msgid "That is not a valid time."
+msgstr "Ese tiempo no es válido."
+
+#: src/shutdown_timer/dialogs.py:101
+msgid "No"
+msgstr "No"
+
+#: src/shutdown_timer/dialogs.py:113
+msgid "OK"
+msgstr "Aceptar"
+
+#: src/shutdown_timer/main_window.py:22
+msgid "About Shutdown Timer"
+msgstr "Acerca del Shutdown Timer"
+
+#: src/shutdown_timer/main_window.py:24
+msgid "Menu"
+msgstr "Menú"
+
+#: src/shutdown_timer/main_window.py:26
+msgid "Shutting down will ask for your password (the permission from the installer is missing)."
+msgstr "Al apagar se pedirá tu contraseña (falta el permiso del instalador)."
+
+#: src/shutdown_timer/main_window.py:31
+msgid "What to do?"
+msgstr "¿Qué hacer?"
+
+#: src/shutdown_timer/main_window.py:32
+msgid "Action"
+msgstr "Acción"
+
+#: src/shutdown_timer/main_window.py:37
+msgid "When?"
+msgstr "¿Cuándo?"
+
+#: src/shutdown_timer/main_window.py:38
+msgid "Mode"
+msgstr "Modo"
+
+#: src/shutdown_timer/main_window.py:39
+msgid "After a time"
+msgstr "Dentro de un tiempo"
+
+#: src/shutdown_timer/main_window.py:39
+msgid "At a time of day"
+msgstr "A una hora"
+
+#: src/shutdown_timer/main_window.py:41
+msgid "Hours"
+msgstr "Horas"
+
+#: src/shutdown_timer/main_window.py:43
+msgid "Minutes"
+msgstr "Minutos"
+
+#: src/shutdown_timer/main_window.py:52
+msgid "Asks for a password to stop or change the timer"
+msgstr "Pide una contraseña para detener o cambiar el temporizador"
+
+#: src/shutdown_timer/main_window.py:56
+msgid "Save as default"
+msgstr "Guardar como predeterminado"
+
+#: src/shutdown_timer/main_window.py:57
+msgid "Opens with these values next time"
+msgstr "La próxima vez se abrirá con estos valores"
+
+#: src/shutdown_timer/main_window.py:122 src/shutdown_timer/main_window.py:138
+msgid "Choose a time greater than zero"
+msgstr "Elige un tiempo mayor que cero"
+
+#: src/shutdown_timer/main_window.py:126
+#, python-format
+msgid "%(action)s at %(time)s (in %(hours)d h %(minutes)02d min)"
+msgstr "%(action)s a las %(time)s (dentro de %(hours)d h %(minutes)02d min)"
+
+#: src/shutdown_timer/main_window.py:132
+msgid "Saved. The window will open with these values."
+msgstr "Guardado. La ventana se abrirá con estos valores."
+
+#: src/shutdown_timer/power.py:25
+msgid "Shut down"
+msgstr "Apagar"
+
+#: src/shutdown_timer/power.py:26
+msgid "Restart"
+msgstr "Reiniciar"
+
+#: src/shutdown_timer/power.py:27
+msgid "Suspend"
+msgstr "Suspender"
+
+#: src/shutdown_timer/power.py:28
+msgid "Lock screen"
+msgstr "Bloquear la pantalla"
+
+#: src/shutdown_timer/power.py:35
+msgid "Shutting down in"
+msgstr "Apagando en"
+
+#: src/shutdown_timer/power.py:36
+msgid "Restarting in"
+msgstr "Reiniciando en"
+
+#: src/shutdown_timer/power.py:37
+msgid "Suspending in"
+msgstr "Suspendiendo en"
+
+#: src/shutdown_timer/power.py:38
+msgid "Locking in"
+msgstr "Bloqueando en"

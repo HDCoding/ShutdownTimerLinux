@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Shutdown Timer
+Comment=Shut down, restart, suspend or lock the computer after a time
+Comment[pt_BR]=Desliga, reinicia, suspende ou bloqueia o computador depois de um tempo
+Comment[es]=Apaga, reinicia, suspende o bloquea el ordenador después de un tiempo
+Exec=shutdown-timer-linux
+Icon=io.github.hdcoding.ShutdownTimerLinux
+Terminal=false
+Categories=Utility;GTK;
+Keywords=shutdown;timer;power off;restart;sleep;desligar;temporizador;apagar;
+Keywords[pt_BR]=desligar;temporizador;reiniciar;suspender;bloquear;shutdown;timer;
+Keywords[es]=apagar;temporizador;reiniciar;suspender;bloquear;shutdown;timer;
+StartupNotify=true
+SingleMainWindow=true
+DBusActivatable=false

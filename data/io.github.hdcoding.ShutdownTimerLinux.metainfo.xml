@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.hdcoding.ShutdownTimerLinux</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Shutdown Timer</name>
+  <summary>Shut down, restart, suspend or lock the computer after a time</summary>
+  <description>
+    <p>Pick what to do and when, and let the computer do it by itself. Made for people who do not use the
+      terminal.</p>
+    <ul>
+      <li>Shut down, restart, suspend or lock the screen</li>
+      <li>After a time (e.g. 3 h 2 min) or at a time of day</li>
+      <li>Saves your usual time: open and press Start</li>
+      <li>Countdown window that changes color as time runs out, and notifications before the end</li>
+      <li>Right-click menu: pause, reset, new time, +15 min, +30 min, +1 hour, stop</li>
+      <li>Optional password to stop or change the timer</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.hdcoding.ShutdownTimerLinux.desktop</launchable>
+  <url type="homepage">https://github.com/HDCoding/ShutdownTimerLinux</url>
+  <url type="bugtracker">https://github.com/HDCoding/ShutdownTimerLinux/issues</url>
+  <developer id="io.github.hdcoding">
+    <name>HDCoding</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-11-27"/>
+  </releases>
+</component>

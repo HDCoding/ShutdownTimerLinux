@@ -1,0 +1,341 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Shutdown Timer Linux package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Shutdown Timer Linux 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/HDCoding/ShutdownTimerLinux/issues\n"
+"POT-Creation-Date: 2026-11-27 11:19-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/shutdown_timer/app.py:49 src/shutdown_timer/app.py:104
+#: src/shutdown_timer/app.py:258 src/shutdown_timer/countdown_window.py:35
+#: src/shutdown_timer/main_window.py:15
+msgid "Shutdown Timer"
+msgstr ""
+
+#: src/shutdown_timer/app.py:102
+msgid "A shutdown timer is running"
+msgstr ""
+
+#: src/shutdown_timer/app.py:104
+msgid "Show countdown"
+msgstr ""
+
+#: src/shutdown_timer/app.py:104 src/shutdown_timer/countdown_window.py:16
+msgid "Pause"
+msgstr ""
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:16
+msgid "Resume"
+msgstr ""
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:250
+#: src/shutdown_timer/countdown_window.py:21
+msgid "+15 minutes"
+msgstr ""
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:21
+msgid "+30 minutes"
+msgstr ""
+
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/countdown_window.py:21
+msgid "+1 hour"
+msgstr ""
+
+#: src/shutdown_timer/app.py:106 src/shutdown_timer/countdown_window.py:28
+msgid "Stop and exit"
+msgstr ""
+
+#: src/shutdown_timer/app.py:114
+#, python-format
+msgid "at %s"
+msgstr ""
+
+#: src/shutdown_timer/app.py:115
+#, python-format
+msgid "on %(date)s at %(time)s"
+msgstr ""
+
+#: src/shutdown_timer/app.py:168
+#, python-format
+msgid "It did not work: %s"
+msgstr ""
+
+#: src/shutdown_timer/app.py:168
+msgid "unknown error"
+msgstr ""
+
+#: src/shutdown_timer/app.py:204
+msgid "Stop the timer?"
+msgstr ""
+
+#: src/shutdown_timer/app.py:205
+msgid "The computer will not be turned off."
+msgstr ""
+
+#: src/shutdown_timer/app.py:205
+msgid "Stop"
+msgstr ""
+
+#: src/shutdown_timer/app.py:210
+msgid "Timer stopped"
+msgstr ""
+
+#: src/shutdown_timer/app.py:210
+msgid "Nothing will happen to the computer."
+msgstr ""
+
+#: src/shutdown_timer/app.py:217
+msgid "Still counting"
+msgstr ""
+
+#: src/shutdown_timer/app.py:217
+msgid "Open Shutdown Timer again or use the icon near the clock to see it."
+msgstr ""
+
+#: src/shutdown_timer/app.py:243
+#, python-format
+msgid "%d hour left"
+msgid_plural "%d hours left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/shutdown_timer/app.py:245
+#, python-format
+msgid "%d minute left"
+msgid_plural "%d minutes left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/shutdown_timer/app.py:247
+#, python-format
+msgid "%d second left"
+msgid_plural "%d seconds left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/shutdown_timer/app.py:251
+msgid "Show"
+msgstr ""
+
+#: src/shutdown_timer/app.py:261
+msgid ""
+"Pick a time and let the computer shut down, restart, suspend or lock by "
+"itself."
+msgstr ""
+
+#: src/shutdown_timer/app.py:262
+msgid "translator-credits"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:17
+msgid "Reset timer"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:18
+msgid "Set a new time…"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:27
+msgid "Hide (keeps running)"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:40
+msgid "Options"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:45
+msgid "Right-click for options"
+msgstr ""
+
+#: src/shutdown_timer/countdown_window.py:81
+msgid "Paused"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:29
+msgid "Cancel"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:41 src/shutdown_timer/dialogs.py:63
+#: src/shutdown_timer/dialogs.py:64
+msgid "Password"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:42
+msgid "Repeat the password"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:43 src/shutdown_timer/main_window.py:51
+msgid "Protect with a password"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:44
+msgid "Stopping, pausing or changing the timer will ask for this password."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:45 src/shutdown_timer/main_window.py:59
+msgid "Start"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:51
+msgid "The password is empty."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:53
+msgid "The passwords are different."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:64
+msgid "This timer is protected. Type the password to continue."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:65
+msgid "Unlock"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:73
+msgid "Wrong password. The timer was not changed."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:81
+msgid "e.g. 1:30 or 90"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:82
+msgid "New time"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:83
+msgid ""
+"Hours and minutes (1:30) or only minutes (90). It replaces the current time."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:84
+msgid "Change"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:91
+msgid "That is not a valid time."
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:101
+msgid "No"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:113
+msgid "OK"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:22
+msgid "About Shutdown Timer"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:24
+msgid "Menu"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:26
+msgid ""
+"Shutting down will ask for your password (the permission from the installer "
+"is missing)."
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:31
+msgid "What to do?"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:32
+msgid "Action"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:37
+msgid "When?"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:38
+msgid "Mode"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:39
+msgid "After a time"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:39
+msgid "At a time of day"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:41
+msgid "Hours"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:43
+msgid "Minutes"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:52
+msgid "Asks for a password to stop or change the timer"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:56
+msgid "Save as default"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:57
+msgid "Opens with these values next time"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:122 src/shutdown_timer/main_window.py:138
+msgid "Choose a time greater than zero"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:126
+#, python-format
+msgid "%(action)s at %(time)s (in %(hours)d h %(minutes)02d min)"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:132
+msgid "Saved. The window will open with these values."
+msgstr ""
+
+#: src/shutdown_timer/power.py:25
+msgid "Shut down"
+msgstr ""
+
+#: src/shutdown_timer/power.py:26
+msgid "Restart"
+msgstr ""
+
+#: src/shutdown_timer/power.py:27
+msgid "Suspend"
+msgstr ""
+
+#: src/shutdown_timer/power.py:28
+msgid "Lock screen"
+msgstr ""
+
+#: src/shutdown_timer/power.py:35
+msgid "Shutting down in"
+msgstr ""
+
+#: src/shutdown_timer/power.py:36
+msgid "Restarting in"
+msgstr ""
+
+#: src/shutdown_timer/power.py:37
+msgid "Suspending in"
+msgstr ""
+
+#: src/shutdown_timer/power.py:38
+msgid "Locking in"
+msgstr ""

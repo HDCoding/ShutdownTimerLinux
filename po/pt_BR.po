@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Shutdown Timer Linux 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/HDCoding/ShutdownTimerLinux/issues\n"
-"POT-Creation-Date: 2026-11-27 11:19-0300\n"
+"POT-Creation-Date: 2026-11-27 11:43-0300\n"
 "PO-Revision-Date: 2026-11-27 11:19-0300\n"
 "Last-Translator: HDCoding\n"
 "Language-Team: none\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: src/shutdown_timer/app.py:49 src/shutdown_timer/app.py:104
-#: src/shutdown_timer/app.py:258 src/shutdown_timer/countdown_window.py:35
+#: src/shutdown_timer/app.py:265 src/shutdown_timer/countdown_window.py:35
 #: src/shutdown_timer/main_window.py:15
 msgid "Shutdown Timer"
 msgstr "Shutdown Timer"
@@ -39,7 +39,7 @@ msgstr "Pausar"
 msgid "Resume"
 msgstr "Continuar"
 
-#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:250
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:257
 #: src/shutdown_timer/countdown_window.py:21
 msgid "+15 minutes"
 msgstr "+15 minutos"
@@ -95,44 +95,54 @@ msgstr "Temporizador parado"
 msgid "Nothing will happen to the computer."
 msgstr "Nada vai acontecer com o computador."
 
-#: src/shutdown_timer/app.py:217
+#: src/shutdown_timer/app.py:221 src/shutdown_timer/app.py:224
 msgid "Still counting"
 msgstr "Continua contando"
 
-#: src/shutdown_timer/app.py:217
-msgid "Open Shutdown Timer again or use the icon near the clock to see it."
-msgstr "Abra o Shutdown Timer de novo ou use o ícone perto do relógio para vê-lo."
+#: src/shutdown_timer/app.py:221
+msgid "Click the icon near the clock to see the countdown again."
+msgstr "Clique no ícone perto do relógio para ver a contagem de novo."
 
-#: src/shutdown_timer/app.py:243
+#: src/shutdown_timer/app.py:224
+msgid "The countdown was minimized. Click its icon in the dock to see it."
+msgstr ""
+"A contagem foi minimizada. Clique no ícone dela na barra lateral (dock) para "
+"vê-la."
+
+#: src/shutdown_timer/app.py:250
 #, python-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "Falta %d hora"
 msgstr[1] "Faltam %d horas"
 
-#: src/shutdown_timer/app.py:245
+#: src/shutdown_timer/app.py:252
 #, python-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "Falta %d minuto"
 msgstr[1] "Faltam %d minutos"
 
-#: src/shutdown_timer/app.py:247
+#: src/shutdown_timer/app.py:254
 #, python-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "Falta %d segundo"
 msgstr[1] "Faltam %d segundos"
 
-#: src/shutdown_timer/app.py:251
+#: src/shutdown_timer/app.py:258
 msgid "Show"
 msgstr "Mostrar"
 
-#: src/shutdown_timer/app.py:261
-msgid "Pick a time and let the computer shut down, restart, suspend or lock by itself."
-msgstr "Escolha um tempo e deixe o computador desligar, reiniciar, suspender ou bloquear sozinho."
+#: src/shutdown_timer/app.py:268
+msgid ""
+"Pick a time and let the computer shut down, restart, suspend or lock by "
+"itself."
+msgstr ""
+"Escolha um tempo e deixe o computador desligar, reiniciar, suspender ou "
+"bloquear sozinho."
 
-#: src/shutdown_timer/app.py:262
+#: src/shutdown_timer/app.py:269
 msgid "translator-credits"
 msgstr "HDCoding"
 
@@ -214,7 +224,8 @@ msgid "New time"
 msgstr "Novo tempo"
 
 #: src/shutdown_timer/dialogs.py:83
-msgid "Hours and minutes (1:30) or only minutes (90). It replaces the current time."
+msgid ""
+"Hours and minutes (1:30) or only minutes (90). It replaces the current time."
 msgstr "Horas e minutos (1:30) ou só minutos (90). Substitui o tempo atual."
 
 #: src/shutdown_timer/dialogs.py:84
@@ -242,8 +253,11 @@ msgid "Menu"
 msgstr "Menu"
 
 #: src/shutdown_timer/main_window.py:26
-msgid "Shutting down will ask for your password (the permission from the installer is missing)."
-msgstr "Ao desligar, vai ser pedida a sua senha (falta a permissão do instalador)."
+msgid ""
+"Shutting down will ask for your password (the permission from the installer "
+"is missing)."
+msgstr ""
+"Ao desligar, vai ser pedida a sua senha (falta a permissão do instalador)."
 
 #: src/shutdown_timer/main_window.py:31
 msgid "What to do?"

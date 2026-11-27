@@ -21,7 +21,7 @@ Download the `.deb` file from the [Releases](https://github.com/HDCoding/Shutdow
 double-click it, or:
 
 ```sh
-sudo apt install ./shutdown-timer-linux_1.0.0_all.deb
+sudo apt install ./shutdown-timer-linux_1.0.1_all.deb
 ```
 
 Works on Ubuntu 24.04 or newer and on distributions based on it (Linux Mint 22+, Pop!_OS, Zorin...).

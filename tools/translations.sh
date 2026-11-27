@@ -9,12 +9,13 @@ DOMAIN=shutdown-timer-linux
 
 if [ "${1:-}" != "compile" ]; then
     xgettext --language=Python --from-code=UTF-8 --keyword=_ --keyword=N_ --keyword=ngettext:1,2 \
-        --add-comments=TRANSLATORS --package-name="Shutdown Timer Linux" --package-version=1.0.0 \
+        --add-comments=TRANSLATORS --package-name="Shutdown Timer Linux" --package-version=1.0.1 \
         --msgid-bugs-address=https://github.com/HDCoding/ShutdownTimerLinux/issues \
         --output=po/$DOMAIN.pot src/shutdown_timer/*.py
     for lang in $(cat po/LINGUAS); do
         if [ -f "po/$lang.po" ]; then
             msgmerge --quiet --update --backup=none --no-fuzzy-matching "po/$lang.po" "po/$DOMAIN.pot"
+            msgattrib --no-obsolete --output-file="po/$lang.po" "po/$lang.po"
         else
             msginit --no-translator --locale="$lang.UTF-8" --input="po/$DOMAIN.pot" --output-file="po/$lang.po"
         fi

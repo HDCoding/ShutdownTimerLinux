@@ -68,6 +68,7 @@ def main():
         return
     setup = json.loads(first)
     indicator = Indicator(setup["labels"], setup.get("icon", "system-shutdown-symbolic"))
+    send({"cmd": "ready"})
 
     def reader():
         for line in sys.stdin:

@@ -16,6 +16,7 @@ class Tray:
         self.on_command = on_command
         self.process = None
         self.stdin = None
+        self.ready = False  # True once the icon is really showing near the clock
         try:
             self.process = Gio.Subprocess.new(
                 [sys.executable, HELPER],
@@ -37,11 +38,16 @@ class Tray:
             line = None
         if line is None:  # helper ended (no tray support)
             self.process = None
+            self.ready = False
+            self.on_command({"cmd": "gone"})
             return
         try:
-            self.on_command(json.loads(line))
+            command = json.loads(line)
         except ValueError:
-            pass
+            command = {}
+        if command.get("cmd") == "ready":
+            self.ready = True
+        self.on_command(command)
         self._read()
 
     def send(self, message):

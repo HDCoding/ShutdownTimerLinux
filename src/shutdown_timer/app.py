@@ -30,7 +30,10 @@ SOURCE_ICONS = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__f
 
 class Application(Adw.Application):
     def __init__(self):
-        super().__init__(application_id=APP_ID, flags=Gio.ApplicationFlags.DEFAULT_FLAGS)
+        flags = Gio.ApplicationFlags.DEFAULT_FLAGS
+        if os.environ.get("SHUTDOWN_TIMER_SELFTEST") == "1":
+            flags |= Gio.ApplicationFlags.NON_UNIQUE  # never talk to a copy the user has open
+        super().__init__(application_id=APP_ID, flags=flags)
         self.timer = None
         self.action = None
         self.salted = None
@@ -212,9 +215,16 @@ class Application(Adw.Application):
         self.quit_now()
 
     def hide_countdown(self):
-        if self.window:
+        """Hides the window when the icon near the clock is there to bring it back; otherwise only minimizes it, so
+        it stays in the dock / Alt+Tab and never gets lost."""
+        if not self.window:
+            return
+        if self.tray and self.tray.ready:
             self.window.set_visible(False)
-            self.notify(_("Still counting"), _("Open Shutdown Timer again or use the icon near the clock to see it."))
+            self.notify(_("Still counting"), _("Click the icon near the clock to see the countdown again."))
+        else:
+            self.window.minimize()
+            self.notify(_("Still counting"), _("The countdown was minimized. Click its icon in the dock to see it."))
 
     def show_countdown(self):
         if self.window:

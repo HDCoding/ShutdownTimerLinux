@@ -33,8 +33,8 @@ Version: $VERSION
 Architecture: all
 Maintainer: HDCoding <juaorok@hotmail.com>
 Installed-Size: $SIZE
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), systemd, polkitd | policykit-1
-Recommends: gir1.2-ayatanaappindicator3-0.1, gnome-shell-extension-appindicator
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-ayatanaappindicator3-0.1, systemd, polkitd | policykit-1
+Recommends: gnome-shell-extension-appindicator
 Section: utils
 Priority: optional
 Homepage: https://github.com/HDCoding/ShutdownTimerLinux

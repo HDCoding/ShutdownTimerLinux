@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Shutdown Timer Linux 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/HDCoding/ShutdownTimerLinux/issues\n"
-"POT-Creation-Date: 2026-11-27 11:19-0300\n"
+"POT-Creation-Date: 2026-11-27 11:43-0300\n"
 "PO-Revision-Date: 2026-11-27 11:19-0300\n"
 "Last-Translator: HDCoding\n"
 "Language-Team: none\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: src/shutdown_timer/app.py:49 src/shutdown_timer/app.py:104
-#: src/shutdown_timer/app.py:258 src/shutdown_timer/countdown_window.py:35
+#: src/shutdown_timer/app.py:265 src/shutdown_timer/countdown_window.py:35
 #: src/shutdown_timer/main_window.py:15
 msgid "Shutdown Timer"
 msgstr "Shutdown Timer"
@@ -39,7 +39,7 @@ msgstr "Pausar"
 msgid "Resume"
 msgstr "Continuar"
 
-#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:250
+#: src/shutdown_timer/app.py:105 src/shutdown_timer/app.py:257
 #: src/shutdown_timer/countdown_window.py:21
 msgid "+15 minutes"
 msgstr "+15 minutos"
@@ -95,44 +95,52 @@ msgstr "Temporizador detenido"
 msgid "Nothing will happen to the computer."
 msgstr "No le pasará nada al ordenador."
 
-#: src/shutdown_timer/app.py:217
+#: src/shutdown_timer/app.py:221 src/shutdown_timer/app.py:224
 msgid "Still counting"
 msgstr "Sigue contando"
 
-#: src/shutdown_timer/app.py:217
-msgid "Open Shutdown Timer again or use the icon near the clock to see it."
-msgstr "Abre de nuevo el Shutdown Timer o usa el icono junto al reloj para verlo."
+#: src/shutdown_timer/app.py:221
+msgid "Click the icon near the clock to see the countdown again."
+msgstr "Haz clic en el icono junto al reloj para volver a ver la cuenta atrás."
 
-#: src/shutdown_timer/app.py:243
+#: src/shutdown_timer/app.py:224
+msgid "The countdown was minimized. Click its icon in the dock to see it."
+msgstr "La cuenta atrás se minimizó. Haz clic en su icono del dock para verla."
+
+#: src/shutdown_timer/app.py:250
 #, python-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "Queda %d hora"
 msgstr[1] "Quedan %d horas"
 
-#: src/shutdown_timer/app.py:245
+#: src/shutdown_timer/app.py:252
 #, python-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "Queda %d minuto"
 msgstr[1] "Quedan %d minutos"
 
-#: src/shutdown_timer/app.py:247
+#: src/shutdown_timer/app.py:254
 #, python-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "Queda %d segundo"
 msgstr[1] "Quedan %d segundos"
 
-#: src/shutdown_timer/app.py:251
+#: src/shutdown_timer/app.py:258
 msgid "Show"
 msgstr "Mostrar"
 
-#: src/shutdown_timer/app.py:261
-msgid "Pick a time and let the computer shut down, restart, suspend or lock by itself."
-msgstr "Elige un tiempo y deja que el ordenador se apague, reinicie, suspenda o bloquee solo."
+#: src/shutdown_timer/app.py:268
+msgid ""
+"Pick a time and let the computer shut down, restart, suspend or lock by "
+"itself."
+msgstr ""
+"Elige un tiempo y deja que el ordenador se apague, reinicie, suspenda o "
+"bloquee solo."
 
-#: src/shutdown_timer/app.py:262
+#: src/shutdown_timer/app.py:269
 msgid "translator-credits"
 msgstr "HDCoding"
 
@@ -179,7 +187,8 @@ msgstr "Proteger con contraseña"
 
 #: src/shutdown_timer/dialogs.py:44
 msgid "Stopping, pausing or changing the timer will ask for this password."
-msgstr "Para detener, pausar o cambiar el temporizador se pedirá esta contraseña."
+msgstr ""
+"Para detener, pausar o cambiar el temporizador se pedirá esta contraseña."
 
 #: src/shutdown_timer/dialogs.py:45 src/shutdown_timer/main_window.py:59
 msgid "Start"
@@ -195,7 +204,8 @@ msgstr "Las contraseñas no coinciden."
 
 #: src/shutdown_timer/dialogs.py:64
 msgid "This timer is protected. Type the password to continue."
-msgstr "Este temporizador está protegido. Escribe la contraseña para continuar."
+msgstr ""
+"Este temporizador está protegido. Escribe la contraseña para continuar."
 
 #: src/shutdown_timer/dialogs.py:65
 msgid "Unlock"
@@ -214,8 +224,10 @@ msgid "New time"
 msgstr "Nuevo tiempo"
 
 #: src/shutdown_timer/dialogs.py:83
-msgid "Hours and minutes (1:30) or only minutes (90). It replaces the current time."
-msgstr "Horas y minutos (1:30) o solo minutos (90). Reemplaza el tiempo actual."
+msgid ""
+"Hours and minutes (1:30) or only minutes (90). It replaces the current time."
+msgstr ""
+"Horas y minutos (1:30) o solo minutos (90). Reemplaza el tiempo actual."
 
 #: src/shutdown_timer/dialogs.py:84
 msgid "Change"
@@ -242,7 +254,9 @@ msgid "Menu"
 msgstr "Menú"
 
 #: src/shutdown_timer/main_window.py:26
-msgid "Shutting down will ask for your password (the permission from the installer is missing)."
+msgid ""
+"Shutting down will ask for your password (the permission from the installer "
+"is missing)."
 msgstr "Al apagar se pedirá tu contraseña (falta el permiso del instalador)."
 
 #: src/shutdown_timer/main_window.py:31

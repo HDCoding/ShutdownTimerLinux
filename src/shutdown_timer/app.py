@@ -103,7 +103,7 @@ class Application(Adw.Application):
         if action != "suspend":
             self.inhibit_cookie = self.inhibit(self.window, Gtk.ApplicationInhibitFlags.SUSPEND,
                                                _("A shutdown timer is running"))
-        self.tray = Tray(self.on_tray_command, {
+        self.tray = None if self.selftest else Tray(self.on_tray_command, {
             "title": _("Shutdown Timer"), "show": _("Show countdown"), "pause": _("Pause"),
             "resume": _("Resume"), "add15": _("+15 minutes"), "add30": _("+30 minutes"), "add60": _("+1 hour"),
             "stop": _("Stop and exit"),
@@ -283,6 +283,25 @@ class Application(Adw.Application):
         self.refresh()
         assert self.window.time_label.get_text() == "00:00:02", self.window.time_label.get_text()
         assert self.window.has_css_class("stage-red") or self.window.has_css_class("stage-black")
+        dialog, entry = dialogs.ask_new_time(self.window, lambda s: None)
+        GLib.timeout_add(800, self._selftest_dialog, dialog, entry)
+        return False
+
+    def _selftest_dialog(self, dialog, entry):
+        ok, bounds = entry.compute_bounds(self.window)
+        height = self.window.get_height()
+        assert ok and bounds.get_height() >= 24, "new-time field has no size"
+        assert bounds.get_y() >= 0 and bounds.get_y() + bounds.get_height() <= height, \
+            f"new-time field outside the window: y={bounds.get_y():.0f} h={bounds.get_height():.0f} window={height}"
+        scroller = entry.get_ancestor(Gtk.ScrolledWindow)
+        if scroller:  # the dialog text scrolls when there is no room: the field must not be scrolled out of view
+            ok, inner = entry.compute_bounds(scroller)
+            assert ok and inner.get_y() >= 0 and inner.get_y() + inner.get_height() <= scroller.get_height(), \
+                f"new-time field hidden by scrolling: y={inner.get_y():.0f} visible={scroller.get_height()}"
+        print(f"SELFTEST dialog ok (field y={bounds.get_y():.0f} h={bounds.get_height():.0f} window={height})",
+              flush=True)
+        dialog.force_close()
+        self.timer.replace(2)
         print("SELFTEST windows ok", flush=True)
         return False
 

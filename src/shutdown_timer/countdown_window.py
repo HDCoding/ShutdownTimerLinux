@@ -32,9 +32,10 @@ def build_menu(paused):
 
 class CountdownWindow(Adw.ApplicationWindow):
     def __init__(self, app, action):
-        super().__init__(application=app, title=_("Shutdown Timer"), default_width=380, default_height=230,
+        super().__init__(application=app, title=_("Shutdown Timer"), default_width=420, default_height=340,
                          css_classes=["countdown"])
         self.app = app
+        self.set_size_request(360, 320)  # room for the "new time" and password dialogs, which open inside it
 
         self.title = Adw.WindowTitle(title=power.action_title(action))
         self.menu_button = Gtk.MenuButton(icon_name="view-more-symbolic", tooltip_text=_("Options"))

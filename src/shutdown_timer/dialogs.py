@@ -41,7 +41,7 @@ def ask_new_password(parent, on_done):
     first = Gtk.PasswordEntry(show_peek_icon=True, placeholder_text=_("Password"))
     second = Gtk.PasswordEntry(show_peek_icon=True, placeholder_text=_("Repeat the password"))
     dialog = _entry_dialog(_("Protect with a password"),
-                           _("Stopping, pausing or changing the timer will ask for this password."),
+                           _("Asked to stop or change the timer."),
                            [first, second], _("Start"))
 
     def on_response(dialog, response):
@@ -61,7 +61,7 @@ def ask_new_password(parent, on_done):
 def ask_password(parent, salted, on_ok):
     """Asks the password set at start; calls on_ok() only when it is right."""
     entry = Gtk.PasswordEntry(show_peek_icon=True, placeholder_text=_("Password"))
-    dialog = _entry_dialog(_("Password"), _("This timer is protected. Type the password to continue."),
+    dialog = _entry_dialog(_("Password"), _("Type the password to continue."),
                            [entry], _("Unlock"))
 
     def on_response(dialog, response):
@@ -78,10 +78,8 @@ def ask_password(parent, salted, on_ok):
 
 def ask_new_time(parent, on_done):
     """Asks for a new time ("1:30" or "90" minutes); calls on_done(seconds)."""
-    entry = Gtk.Entry(placeholder_text=_("e.g. 1:30 or 90"))
-    dialog = _entry_dialog(_("New time"),
-                           _("Hours and minutes (1:30) or only minutes (90). It replaces the current time."),
-                           [entry], _("Change"))
+    entry = Gtk.Entry(placeholder_text=_("e.g. 1:30 or 90"), input_purpose=Gtk.InputPurpose.DIGITS)
+    dialog = _entry_dialog(_("New time"), _("1:30 = 1 h 30 min · 90 = 90 min"), [entry], _("Change"))
 
     def on_response(dialog, response):
         if response != "ok":
@@ -94,6 +92,7 @@ def ask_new_time(parent, on_done):
 
     dialog.connect("response", on_response)
     dialog.present(parent)
+    return dialog, entry
 
 
 def confirm(parent, heading, body, yes_label, on_yes, destructive=True):

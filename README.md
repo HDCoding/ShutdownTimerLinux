@@ -1,7 +1,10 @@
 # Shutdown Timer Linux
 
 Pick a time and let the computer **shut down, restart, suspend or lock** by itself. A simple window for people who
-do not use the terminal. Inspired by ShutdownTimerClassic for Windows.
+do not use the terminal.
+
+Inspired by [ShutdownTimerClassic](https://github.com/lukaslangrock/ShutdownTimerClassic) by Lukas Langrock, a
+shutdown timer for Windows. No code was copied: only the ideas, rewritten for Linux.
 
 - After a time (e.g. 3 h 2 min) or at a time of day
 - **Save as default**: next time just open it and press Start

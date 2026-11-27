@@ -20,7 +20,7 @@ install -m 644 data/$APP_ID.desktop "$ROOT/usr/share/applications/"
 install -m 644 data/icons/hicolor/scalable/apps/$APP_ID.svg "$ROOT/usr/share/icons/hicolor/scalable/apps/"
 install -m 644 data/$APP_ID.metainfo.xml "$ROOT/usr/share/metainfo/"
 install -m 644 data/50-$NAME.rules "$ROOT/usr/share/polkit-1/rules.d/"
-for lang in $(cat po/LINGUAS); do
+for lang in $(cat po/LANGUAGES); do
     mkdir -p "$ROOT/usr/share/locale/$lang/LC_MESSAGES"
     install -m 644 "build/locale/$lang/LC_MESSAGES/$NAME.mo" "$ROOT/usr/share/locale/$lang/LC_MESSAGES/"
 done

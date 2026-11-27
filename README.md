@@ -87,7 +87,7 @@ The second one needs `gtk4-broadwayd` (package `libgtk-4-bin`).
 
 The texts live in the `po/` folder, one file per language. To add one (e.g. French, `fr`):
 
-1. Add `fr` on a new line in `po/LINGUAS`
+1. Add `fr` on a new line in `po/LANGUAGES`
 2. Run `tools/translations.sh` (creates `po/fr.po`)
 3. Fill in the `msgstr ""` lines in `po/fr.po` (Poedit or any text editor). For `msgid "English"`, write the
    name of your language in your language (e.g. `Français`): it is what appears in the app's language list

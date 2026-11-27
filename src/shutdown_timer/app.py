@@ -6,7 +6,7 @@ import sys
 
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
 
-from . import APP_ID, VERSION, WEBSITE, dialogs, power
+from . import APP_ID, VERSION, WEBSITE, dialogs, i18n, power, settings
 from .countdown_window import CountdownWindow
 from .i18n import _, ngettext
 from .main_window import MainWindow
@@ -49,6 +49,7 @@ class Application(Adw.Application):
 
     def do_startup(self):
         Adw.Application.do_startup(self)
+        i18n.set_language(settings.load().language)
         GLib.set_application_name(_("Shutdown Timer"))
         provider = Gtk.CssProvider()
         provider.load_from_string(CSS)
@@ -58,6 +59,7 @@ class Application(Adw.Application):
             Gtk.IconTheme.get_for_display(display).add_search_path(SOURCE_ICONS)
 
         self._action("about", self.on_about)
+        self._action("language", self.on_language)
         self._action("show", lambda *_: self.show_countdown())
         self._action("pause", lambda *_: self.guarded(self.toggle_pause))
         self._action("reset", lambda *_: self.guarded(self.reset))
@@ -269,6 +271,26 @@ class Application(Adw.Application):
         notification.add_button(_("Show"), "app.show")
         self.send_notification("left", notification)
 
+    # --- language ---------------------------------------------------------------------------------------------
+
+    def on_language(self, *args):
+        parent = self.get_active_window()
+        dialogs.ask_language(parent, i18n.available_languages(), settings.load().language,
+                             WEBSITE + "#translate-it-into-your-language", self.change_language)
+
+    def change_language(self, code):
+        saved = settings.load()
+        saved.language = code
+        settings.save(saved)
+        i18n.set_language(code)
+        GLib.set_application_name(_("Shutdown Timer"))
+        if self.main_window and not self.timer:  # rebuild the window in the new language, at the same place
+            old, self.main_window = self.main_window, None
+            self.main_window = MainWindow(self)
+            self.main_window.connect("close-request", self._forget_main)
+            self.main_window.present()
+            old.destroy()
+
     # --- about ------------------------------------------------------------------------------------------------
 
     def on_about(self, *args):
@@ -283,6 +305,17 @@ class Application(Adw.Application):
     # --- self test (SHUTDOWN_TIMER_SELFTEST=1, used by tests/run-selftest.sh) ---------------------------------
 
     def _selftest_start(self):
+        names = dict(i18n.available_languages())
+        assert names.get("pt_BR") == "Português (Brasil)" and names.get("es") == "Español", names
+        dialog, dropdown = dialogs.ask_language(self.main_window, i18n.available_languages(), "", WEBSITE, print)
+        dialog.force_close()
+        self.change_language("es")
+        assert self.main_window.action_row.get_title() == "Acción", self.main_window.action_row.get_title()
+        self.change_language("en")
+        assert self.main_window.action_row.get_title() == "Action", self.main_window.action_row.get_title()
+        self.change_language("")
+        assert settings.load().language == ""
+        print("SELFTEST language ok " + ", ".join(names.values()), flush=True)
         self.start_timer("poweroff", 3, None)
         self.add(60)
         self.toggle_pause()

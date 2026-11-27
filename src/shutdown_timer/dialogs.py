@@ -95,6 +95,29 @@ def ask_new_time(parent, on_done):
     return dialog, entry
 
 
+def ask_language(parent, languages, current, help_url, on_done):
+    """Language list ("Automatic" first) plus a small link for people who want to help translate."""
+    names = [_("Automatic (same as the system)")] + [name for _code, name in languages]
+    codes = [""] + [code for code, _name in languages]
+    dropdown = Gtk.DropDown.new_from_strings(names)
+    dropdown.set_selected(codes.index(current) if current in codes else 0)
+    link = Gtk.Label(use_markup=True, wrap=True, justify=Gtk.Justification.CENTER, css_classes=["caption"],
+                     label=_("Your language is missing? <a href=\"%s\">Help translate</a>") % help_url)
+    dialog = Adw.AlertDialog(heading=_("Language"))
+    box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+    box.append(dropdown)
+    box.append(link)
+    dialog.set_extra_child(box)
+    dialog.add_response("cancel", _("Cancel"))
+    dialog.add_response("ok", _("Change"))
+    dialog.set_response_appearance("ok", Adw.ResponseAppearance.SUGGESTED)
+    dialog.set_default_response("ok")
+    dialog.set_close_response("cancel")
+    dialog.connect("response", lambda d, r: on_done(codes[dropdown.get_selected()]) if r == "ok" else None)
+    dialog.present(parent)
+    return dialog, dropdown
+
+
 def confirm(parent, heading, body, yes_label, on_yes, destructive=True):
     dialog = Adw.AlertDialog(heading=heading, body=body)
     dialog.add_response("no", _("No"))

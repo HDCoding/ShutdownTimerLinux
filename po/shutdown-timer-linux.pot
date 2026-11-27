@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Shutdown Timer Linux 1.0.2\n"
+"Project-Id-Version: Shutdown Timer Linux 1.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/HDCoding/ShutdownTimerLinux/issues\n"
-"POT-Creation-Date: 2026-11-27 11:59-0300\n"
+"POT-Creation-Date: 2026-11-27 12:07-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,132 +18,133 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: src/shutdown_timer/app.py:52 src/shutdown_timer/app.py:108
-#: src/shutdown_timer/app.py:276 src/shutdown_timer/countdown_window.py:35
+#: src/shutdown_timer/app.py:53 src/shutdown_timer/app.py:110
+#: src/shutdown_timer/app.py:286 src/shutdown_timer/app.py:298
+#: src/shutdown_timer/countdown_window.py:35
 #: src/shutdown_timer/main_window.py:15
 msgid "Shutdown Timer"
 msgstr ""
 
-#: src/shutdown_timer/app.py:106
+#: src/shutdown_timer/app.py:108
 msgid "A shutdown timer is running"
 msgstr ""
 
-#: src/shutdown_timer/app.py:108
+#: src/shutdown_timer/app.py:110
 msgid "Show countdown"
 msgstr ""
 
-#: src/shutdown_timer/app.py:108
+#: src/shutdown_timer/app.py:110
 msgid "Hide countdown"
 msgstr ""
 
-#: src/shutdown_timer/app.py:108 src/shutdown_timer/countdown_window.py:16
+#: src/shutdown_timer/app.py:110 src/shutdown_timer/countdown_window.py:16
 msgid "Pause"
 msgstr ""
 
-#: src/shutdown_timer/app.py:109 src/shutdown_timer/countdown_window.py:16
+#: src/shutdown_timer/app.py:111 src/shutdown_timer/countdown_window.py:16
 msgid "Resume"
 msgstr ""
 
-#: src/shutdown_timer/app.py:109 src/shutdown_timer/app.py:268
+#: src/shutdown_timer/app.py:111 src/shutdown_timer/app.py:270
 #: src/shutdown_timer/countdown_window.py:21
 msgid "+15 minutes"
 msgstr ""
 
-#: src/shutdown_timer/app.py:109 src/shutdown_timer/countdown_window.py:21
+#: src/shutdown_timer/app.py:111 src/shutdown_timer/countdown_window.py:21
 msgid "+30 minutes"
 msgstr ""
 
-#: src/shutdown_timer/app.py:109 src/shutdown_timer/countdown_window.py:21
+#: src/shutdown_timer/app.py:111 src/shutdown_timer/countdown_window.py:21
 msgid "+1 hour"
 msgstr ""
 
-#: src/shutdown_timer/app.py:110 src/shutdown_timer/countdown_window.py:28
+#: src/shutdown_timer/app.py:112 src/shutdown_timer/countdown_window.py:28
 msgid "Stop and exit"
 msgstr ""
 
-#: src/shutdown_timer/app.py:118
+#: src/shutdown_timer/app.py:120
 #, python-format
 msgid "at %s"
 msgstr ""
 
-#: src/shutdown_timer/app.py:119
+#: src/shutdown_timer/app.py:121
 #, python-format
 msgid "on %(date)s at %(time)s"
 msgstr ""
 
-#: src/shutdown_timer/app.py:172
+#: src/shutdown_timer/app.py:174
 #, python-format
 msgid "It did not work: %s"
 msgstr ""
 
-#: src/shutdown_timer/app.py:172
+#: src/shutdown_timer/app.py:174
 msgid "unknown error"
 msgstr ""
 
-#: src/shutdown_timer/app.py:208
+#: src/shutdown_timer/app.py:210
 msgid "Stop the timer?"
 msgstr ""
 
-#: src/shutdown_timer/app.py:209
+#: src/shutdown_timer/app.py:211
 msgid "The computer will not be turned off."
 msgstr ""
 
-#: src/shutdown_timer/app.py:209
+#: src/shutdown_timer/app.py:211
 msgid "Stop"
 msgstr ""
 
-#: src/shutdown_timer/app.py:214
+#: src/shutdown_timer/app.py:216
 msgid "Timer stopped"
 msgstr ""
 
-#: src/shutdown_timer/app.py:214
+#: src/shutdown_timer/app.py:216
 msgid "Nothing will happen to the computer."
 msgstr ""
 
-#: src/shutdown_timer/app.py:225 src/shutdown_timer/app.py:228
+#: src/shutdown_timer/app.py:227 src/shutdown_timer/app.py:230
 msgid "Still counting"
 msgstr ""
 
-#: src/shutdown_timer/app.py:225
+#: src/shutdown_timer/app.py:227
 msgid "Click the icon near the clock to see the countdown again."
 msgstr ""
 
-#: src/shutdown_timer/app.py:228
+#: src/shutdown_timer/app.py:230
 msgid "The countdown was minimized. Click its icon in the dock to see it."
 msgstr ""
 
-#: src/shutdown_timer/app.py:261
+#: src/shutdown_timer/app.py:263
 #, python-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/shutdown_timer/app.py:263
+#: src/shutdown_timer/app.py:265
 #, python-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/shutdown_timer/app.py:265
+#: src/shutdown_timer/app.py:267
 #, python-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/shutdown_timer/app.py:269
+#: src/shutdown_timer/app.py:271
 msgid "Show"
 msgstr ""
 
-#: src/shutdown_timer/app.py:279
+#: src/shutdown_timer/app.py:301
 msgid ""
 "Pick a time and let the computer shut down, restart, suspend or lock by "
 "itself."
 msgstr ""
 
-#: src/shutdown_timer/app.py:280
+#: src/shutdown_timer/app.py:302
 msgid "translator-credits"
 msgstr ""
 
@@ -171,7 +172,7 @@ msgstr ""
 msgid "Paused"
 msgstr ""
 
-#: src/shutdown_timer/dialogs.py:29
+#: src/shutdown_timer/dialogs.py:29 src/shutdown_timer/dialogs.py:111
 msgid "Cancel"
 msgstr ""
 
@@ -184,7 +185,7 @@ msgstr ""
 msgid "Repeat the password"
 msgstr ""
 
-#: src/shutdown_timer/dialogs.py:43 src/shutdown_timer/main_window.py:51
+#: src/shutdown_timer/dialogs.py:43 src/shutdown_timer/main_window.py:52
 msgid "Protect with a password"
 msgstr ""
 
@@ -192,7 +193,7 @@ msgstr ""
 msgid "Asked to stop or change the timer."
 msgstr ""
 
-#: src/shutdown_timer/dialogs.py:45 src/shutdown_timer/main_window.py:59
+#: src/shutdown_timer/dialogs.py:45 src/shutdown_timer/main_window.py:60
 msgid "Start"
 msgstr ""
 
@@ -228,7 +229,7 @@ msgstr ""
 msgid "1:30 = 1 h 30 min · 90 = 90 min"
 msgstr ""
 
-#: src/shutdown_timer/dialogs.py:82
+#: src/shutdown_timer/dialogs.py:82 src/shutdown_timer/dialogs.py:112
 msgid "Change"
 msgstr ""
 
@@ -237,81 +238,100 @@ msgid "That is not a valid time."
 msgstr ""
 
 #: src/shutdown_timer/dialogs.py:100
+msgid "Automatic (same as the system)"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:105
+#, python-format
+msgid "Your language is missing? <a href=\"%s\">Help translate</a>"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:106 src/shutdown_timer/main_window.py:22
+msgid "Language"
+msgstr ""
+
+#: src/shutdown_timer/dialogs.py:123
 msgid "No"
 msgstr ""
 
-#: src/shutdown_timer/dialogs.py:112
+#: src/shutdown_timer/dialogs.py:135
 msgid "OK"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:22
+#. TRANSLATORS: write the name of YOUR language, in your language (e.g. "Português (Brasil)", "日本語").
+#. It is shown in the language list of the app.
+#: src/shutdown_timer/i18n.py:83
+msgid "English"
+msgstr ""
+
+#: src/shutdown_timer/main_window.py:23
 msgid "About Shutdown Timer"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:24
+#: src/shutdown_timer/main_window.py:25
 msgid "Menu"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:26
+#: src/shutdown_timer/main_window.py:27
 msgid ""
 "Shutting down will ask for your password (the permission from the installer "
 "is missing)."
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:31
+#: src/shutdown_timer/main_window.py:32
 msgid "What to do?"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:32
+#: src/shutdown_timer/main_window.py:33
 msgid "Action"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:37
+#: src/shutdown_timer/main_window.py:38
 msgid "When?"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:38
+#: src/shutdown_timer/main_window.py:39
 msgid "Mode"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:39
+#: src/shutdown_timer/main_window.py:40
 msgid "After a time"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:39
+#: src/shutdown_timer/main_window.py:40
 msgid "At a time of day"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:41
+#: src/shutdown_timer/main_window.py:42
 msgid "Hours"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:43
+#: src/shutdown_timer/main_window.py:44
 msgid "Minutes"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:52
+#: src/shutdown_timer/main_window.py:53
 msgid "Asks for a password to stop or change the timer"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:56
+#: src/shutdown_timer/main_window.py:57
 msgid "Save as default"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:57
+#: src/shutdown_timer/main_window.py:58
 msgid "Opens with these values next time"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:122 src/shutdown_timer/main_window.py:138
+#: src/shutdown_timer/main_window.py:124 src/shutdown_timer/main_window.py:140
 msgid "Choose a time greater than zero"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:126
+#: src/shutdown_timer/main_window.py:128
 #, python-format
 msgid "%(action)s at %(time)s (in %(hours)d h %(minutes)02d min)"
 msgstr ""
 
-#: src/shutdown_timer/main_window.py:132
+#: src/shutdown_timer/main_window.py:134
 msgid "Saved. The window will open with these values."
 msgstr ""
 

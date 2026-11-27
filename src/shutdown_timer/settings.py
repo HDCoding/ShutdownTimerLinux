@@ -17,6 +17,7 @@ class Settings:
     hours: int = 1
     minutes: int = 0
     use_password: bool = False
+    language: str = ""  # "" = same as the system
 
     def clean(self):
         if self.action not in ACTIONS:
@@ -27,6 +28,9 @@ class Settings:
         self.hours = min(max(int(self.hours), 0), limit)
         self.minutes = min(max(int(self.minutes), 0), 59)
         self.use_password = bool(self.use_password)
+        self.language = str(self.language or "")
+        if not all(c.isalnum() or c in "_@-" for c in self.language):
+            self.language = ""
         return self
 
 

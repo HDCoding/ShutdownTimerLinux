@@ -13,7 +13,7 @@ shutdown timer for Windows. No code was copied: only the ideas, rewritten for Li
 - Right-click menu: pause, reset, set a new time, +15 min, +30 min, +1 hour, hide, stop
 - Icon near the clock (needs the AppIndicator extension, already on in Ubuntu)
 - Optional password to stop or change the timer
-- English, Português (Brasil) and Español
+- English, Português (Brasil) and Español: follows the system, or pick one in the menu (⋮ → Language)
 
 ## Install
 
@@ -21,7 +21,7 @@ Download the `.deb` file from the [Releases](https://github.com/HDCoding/Shutdow
 double-click it, or:
 
 ```sh
-sudo apt install ./shutdown-timer-linux_1.0.3_all.deb
+sudo apt install ./shutdown-timer-linux_1.1.0_all.deb
 ```
 
 Works on Ubuntu 24.04 or newer and on distributions based on it (Linux Mint 22+, Pop!_OS, Zorin...).
@@ -52,7 +52,8 @@ The texts live in the `po/` folder, one file per language. To add one (e.g. Fren
 
 1. Add `fr` on a new line in `po/LINGUAS`
 2. Run `tools/translations.sh` (creates `po/fr.po`)
-3. Fill in the `msgstr ""` lines in `po/fr.po` (Poedit or any text editor)
+3. Fill in the `msgstr ""` lines in `po/fr.po` (Poedit or any text editor). For `msgid "English"`, write the
+   name of your language in your language (e.g. `Français`): it is what appears in the app's language list
 4. Open a pull request
 
 When texts change in the code, `tools/translations.sh` updates every `.po` file.

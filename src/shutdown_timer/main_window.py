@@ -19,6 +19,7 @@ class MainWindow(Adw.ApplicationWindow):
 
         header = Adw.HeaderBar()
         menu = Gio.Menu()
+        menu.append(_("Language"), "app.language")
         menu.append(_("About Shutdown Timer"), "app.about")
         header.pack_end(Gtk.MenuButton(icon_name="open-menu-symbolic", menu_model=menu,
                                        tooltip_text=_("Menu")))
@@ -100,6 +101,7 @@ class MainWindow(Adw.ApplicationWindow):
             hours=int(self.hours_row.get_value()),
             minutes=int(self.minutes_row.get_value()),
             use_password=self.password_row.get_active(),
+            language=settings.load().language,
         ).clean()
 
     def set_hour_limit(self, mode):
